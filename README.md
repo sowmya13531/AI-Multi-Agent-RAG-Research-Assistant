@@ -1,4 +1,4 @@
-# 📚 AURA – Multi-Agent Retrieval Augmented Research Assistant
+# 📚 A Multi-Agent Retrieval Augmented Research Assistant
 
 ### Autonomous Research Understanding & Report Generation using RAG + Local LLM ollama via Gemma:2-b- Qdrant VectorStore
 ## 🌟 Project Overview

@@ -2,7 +2,7 @@
 
 ### Autonomous Research Understanding & Report Generation using RAG + Local LLM ollama via Gemma:2-b- Qdrant VectorStore
 ## 🌟 Project Overview
-**AURA (Autonomous Unified Research Assistant)** is a modular multi-agent AI system designed to assist in academic research workflows using Retrieval-Augmented Generation (RAG) and a local Large Language Model (LLM) along with Qdrant vectorstore.
+**(Autonomous Unified Research Assistant)AURA** is a modular multi-agent AI system designed to assist in academic research workflows using Retrieval-Augmented Generation (RAG) and a local Large Language Model (LLM) along with Qdrant vectorstore.
 
 The system allows users to upload research papers (PDF format), semantically analyze their content, and generate structured research outputs including:
 
